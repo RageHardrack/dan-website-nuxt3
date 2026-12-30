@@ -2,7 +2,12 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.3] - 2026-12-30
+
+### Changed
+
+- **ci**: CI and release workflows run on Bun 1.5.0, and the Docker builder stage uses `oven/bun:1.5-alpine`.
+- **dev**: formatting now runs through `bun fmt` over the same file set (`bun run format`), with a `bun run format:check` script and a "Format check" CI step; `.prettierrc`, `prettier` and the import-order plugin stay in place for editor integration.
 
 ## [0.1.2] - 2026-11-06
 

@@ -17,7 +17,10 @@ definePageMeta({
         <Heading1>{{ $t('home.title') }}</Heading1>
         <Heading2>{{ $t('home.underConstruction') }}</Heading2>
 
-        <p>{{ $t('home.lastUpdate') }}: {{ dayjs('09-29-2024').format('MM/DD/YY') }}</p>
+        <p>
+          {{ $t('home.lastUpdate') }}:
+          {{ dayjs('09-29-2024').format('MM/DD/YY') }}
+        </p>
 
         <a :href="UTILS_LINKS[0]?.url" target="_blank" rel="nofollow">
           <Icon name="gitHub" size="48px" class="text-primary" />
