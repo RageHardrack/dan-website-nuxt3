@@ -1,7 +1,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Home Page', () => {
-  test('should render hero section and brand elements in Spanish by default', async ({ page }) => {
+  test('should render hero section and brand elements in Spanish by default', async ({
+    page,
+  }) => {
     await page.goto('/');
 
     const heading = page.locator('h1');
@@ -20,7 +22,9 @@ test.describe('Home Page', () => {
     await expect(githubLink.first()).toBeVisible();
   });
 
-  test('should render hero section in English on /en route', async ({ page }) => {
+  test('should render hero section in English on /en route', async ({
+    page,
+  }) => {
     await page.goto('/en');
 
     const subHeading = page.locator('main h2');

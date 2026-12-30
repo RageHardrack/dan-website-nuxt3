@@ -26,7 +26,10 @@ definePageMeta({
 </script>
 
 <template>
-  <LoadingPage :loadMessage="$t('portfolio.loading')" v-if="status === 'pending'" />
+  <LoadingPage
+    :loadMessage="$t('portfolio.loading')"
+    v-if="status === 'pending'"
+  />
 
   <ErrorMessage
     v-else-if="status === 'error' || Boolean(error) || data?.hasError"

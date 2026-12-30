@@ -52,7 +52,7 @@ serves it over REST. There is no Nitro `server/` layer here.
 | **Styles**       | [Tailwind CSS](https://tailwindcss.com/)                 | `^6.14.0`                       | Modular responsive utility system                                         |
 | **State**        | [Pinia](https://pinia.vuejs.org/)                        | `^3.0.4` (`@pinia/nuxt`)        | Reactive global UI state                                                  |
 | **HTTP client**  | `$fetch` (ofetch)                                        | Nuxt native                     | Resilient consumption of the Guilliman REST API, with a `?lang=` parameter |
-| **Package mgr**  | [Bun](https://bun.sh/)                                   | `v1.4+`                         | Installation and script execution                                         |
+| **Package mgr**  | [Bun](https://bun.sh/)                                   | `v1.5+`                         | Installation, script execution and formatting                             |
 | **Local proxy**  | [Portless](https://github.com/antfu-collective/portless) | Port `1355` (HTTP)              | Dev binding without root privileges or privileged ports                   |
 | **Unit tests**   | [Vitest](https://vitest.dev/)                            | `^4.1.11` + `@nuxt/test-utils`  | Component, page and fetch-resilience tests                                |
 | **E2E tests**    | [Playwright](https://playwright.dev/)                    | `^1.62.1`                       | Multi-viewport E2E (desktop & Pixel 7) and i18n                           |
@@ -134,7 +134,8 @@ Set in the `.env` file at the root of the Lascar workspace:
 | `bun run test:e2e`       | Runs the full Playwright E2E suite (desktop & mobile)               |
 | `bun run test:e2e:ui`    | Interactive Playwright UI for visual debugging                      |
 | `bun x vue-tsc --noEmit` | Strict TypeScript and Vue template type checking                     |
-| `bun run format`         | Applies consistent formatting with Prettier                         |
+| `bun run format`         | Formats the code with `bun fmt` (same file set, reads `.prettierrc`) |
+| `bun run format:check`   | Reports files that need formatting without writing them              |
 
 ---
 
