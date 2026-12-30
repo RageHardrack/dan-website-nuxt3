@@ -106,19 +106,17 @@ describe('fetch-handlers utils', () => {
 
       const result = await fetchBlogPage();
       expect(result).toEqual(mockResponse);
-      expect(mockFetch).toHaveBeenCalledWith(
-        expect.stringContaining('/blog'),
-        { params: undefined },
-      );
+      expect(mockFetch).toHaveBeenCalledWith(expect.stringContaining('/blog'), {
+        params: undefined,
+      });
     });
 
     it('should include lang query param when provided', async () => {
       mockFetch.mockResolvedValue({ posts: [] });
       await fetchBlogPage('en');
-      expect(mockFetch).toHaveBeenCalledWith(
-        expect.stringContaining('/blog'),
-        { params: { lang: 'en' } },
-      );
+      expect(mockFetch).toHaveBeenCalledWith(expect.stringContaining('/blog'), {
+        params: { lang: 'en' },
+      });
     });
 
     it('should catch 500 or network errors and return fallback with hasError: true without throwing', async () => {

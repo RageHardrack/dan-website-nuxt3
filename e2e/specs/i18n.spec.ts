@@ -44,7 +44,9 @@ test.describe('Internationalization (i18n) Flows', () => {
       const navbarAboutLinkEn = page.locator('header nav a[href="/en/about"]');
       await expect(navbarAboutLinkEn).toContainText('About');
 
-      const navbarPortfolioLinkEn = page.locator('header nav a[href="/en/portfolio"]');
+      const navbarPortfolioLinkEn = page.locator(
+        'header nav a[href="/en/portfolio"]',
+      );
       await expect(navbarPortfolioLinkEn).toContainText('Portfolio');
     }
 
